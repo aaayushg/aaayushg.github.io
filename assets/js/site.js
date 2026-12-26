@@ -2,26 +2,6 @@
   var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var supportsHover = window.matchMedia("(hover: hover)").matches;
 
-  /* Theme toggle */
-  var themeBtn = document.querySelector(".theme-toggle");
-  if (themeBtn) {
-    var root = document.documentElement;
-    var isDark = root.getAttribute("data-theme") === "dark";
-    themeBtn.setAttribute("aria-pressed", String(isDark));
-    themeBtn.addEventListener("click", function () {
-      isDark = root.getAttribute("data-theme") !== "dark";
-      if (isDark) {
-        root.setAttribute("data-theme", "dark");
-      } else {
-        root.removeAttribute("data-theme");
-      }
-      themeBtn.setAttribute("aria-pressed", String(isDark));
-      try {
-        localStorage.setItem("theme", isDark ? "dark" : "light");
-      } catch (e) {}
-    });
-  }
-
   /* Mobile navigation toggle */
   var toggle = document.querySelector(".nav-toggle");
   var nav = document.getElementById("primary-nav");
