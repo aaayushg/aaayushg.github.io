@@ -16,7 +16,16 @@ redirect_from:
           Machine Learning Scientist and Computational Chemist
         </p>
 
-        <h1 class="hero-title">Aayush Gupta</h1>
+        <div class="hero-identity">
+          <picture class="hero-avatar">
+            <source srcset="{{ '/images/portrait.webp' | relative_url }}" type="image/webp">
+            <img src="{{ site.author.portrait | relative_url }}" alt="Aayush Gupta" width="68" height="68" loading="eager" decoding="async">
+          </picture>
+          <div>
+            <h1 class="hero-title">Aayush Gupta</h1>
+            <p class="hero-meta">Boston, MA · VidaVinci Inc · PhD, UIC</p>
+          </div>
+        </div>
 
         <p class="hero-lead">
           Building <em>3D diffusion models</em>, masked generative architectures, and physics-informed AI for drug discovery.
@@ -67,31 +76,6 @@ redirect_from:
           <span class="portrait-card__loc">Computational Chemistry × AI</span>
         </figcaption>
       </figure>
-
-      <aside class="profile-card" aria-label="Profile summary">
-        <div class="profile-card__photo">
-          <picture>
-            <source srcset="{{ '/images/portrait.webp' | relative_url }}" type="image/webp">
-            <img src="{{ site.author.portrait | relative_url }}" alt="Portrait of Aayush Gupta" width="640" height="800" loading="eager" decoding="async">
-          </picture>
-        </div>
-        <div class="profile-card__body">
-          <div class="profile-card__facts">
-            <div class="profile-fact">
-              <span class="profile-fact__label">Location</span>
-              <span class="profile-fact__val">Boston, MA</span>
-            </div>
-            <div class="profile-fact">
-              <span class="profile-fact__label">Current</span>
-              <span class="profile-fact__val">VidaVinci Inc</span>
-            </div>
-            <div class="profile-fact">
-              <span class="profile-fact__label">Degree</span>
-              <span class="profile-fact__val">PhD, UIC</span>
-            </div>
-          </div>
-        </div>
-      </aside>
     </div>
 
     <div class="impact-strip stagger">
